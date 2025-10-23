@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Order - College Laundry</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/scripts.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="nav-left">
+            <a href="/" class="logo-link">
+                <img src="/images/logo.png" alt="Logo" class="logo">
+                <h1>College Laundry</h1>
+            </a>
+        </div>
+        <ul>
+            <li><a href="/user_dashboard.html">Dashboard</a></li>
+            <li><a href="/api/logout">Logout</a></li>
+        </ul>
+    </nav>
+
+    <form id="placeOrderForm">
+        <h2>Place Your Laundry Order</h2>
+        <input type="text" name="cloth_type" placeholder="Cloth Type (e.g., Shirt, Pants)" required>
+        <select name="wash_type" required>
+            <option value="">Select Wash Type</option>
+            <option value="Wash">Wash</option>
+            <option value="Iron">Iron</option>
+            <option value="Both">Both</option>
+        </select>
+        <input type="number" name="quantity" placeholder="Quantity" min="1" required>
+        <input type="submit" id="submitBtn" value="Place Order">
+    </form>
+
+    <footer>
+        <p>© 2025 College Laundry. All rights reserved.</p>
+    </footer>
+</body>
+</html>

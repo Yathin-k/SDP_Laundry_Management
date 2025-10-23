@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to College Laundry</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="/js/scripts.js"></script>
+</head>
+<body class="main-page fade-in">
+    <nav>
+        <div class="nav-left">
+            <a href="/" class="logo-link">
+                <img src="/images/logo.png" alt="Logo" class="logo">
+                <h1>College Laundry</h1>
+            </a>
+        </div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#location">Location</a></li>
+        </ul>
+        <div class="nav-auth">
+            <a href="/login.html" class="auth-btn login-btn"><i class="fas fa-sign-in-alt"></i> Login</a>
+            <a href="/register.html" class="auth-btn register-btn"><i class="fas fa-user-plus"></i> Register</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Clean. Crisp. College Laundry!</h2>
+        <p>Serving college students with quality laundry services for over 10 years. Affordable, efficient, and trusted by generations of students.</p>
+        <div class="hero-buttons">
+            <a href="#services" class="btn">Our Services</a>
+            <a href="#location" class="btn">Find Us</a>
+            <a href="/register.html" class="btn register-hero-btn"><i class="fas fa-user-plus"></i> Register Now</a>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <h2>About College Laundry</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>College Laundry was established in 2015 by Mr. Venkatesh, who recognized the need for affordable and reliable laundry services for busy college students. For the past 10 years, we have been proudly serving the campus community with dedication and care.</p>
+                    <p>What started as a small operation has grown into a trusted establishment that students rely on for their daily laundry needs. Our commitment to quality service at affordable rates has made us the preferred choice across campus.</p>
+                    <p>We take pride in our work and maintain high standards of cleanliness and efficiency. Though we operate with simplicity, we deliver exceptional results that keep students coming back semester after semester, year after year.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-text">Years of Service</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">1000+</span>
+                        <span class="stat-text">Regular Customers</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-text">Dedication</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2>Our Core Services</h2>
+        <div class="service-cards">
+            <div class="service-card">
+                <i class="fas fa-tshirt service-icon"></i>
+                <h3>Washing</h3>
+                <p>Professional washing services for all your clothes. We use quality detergents that are gentle on fabrics but tough on stains and dirt.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-iron service-icon"></i>
+                <h3>Ironing</h3>
+                <p>Get your clothes perfectly pressed with our expert ironing service. We pay attention to detail for that crisp, professional look.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-check-double service-icon"></i>
+                <h3>Wash & Iron Combo</h3>
+                <p>Save more with our combination service. Get your clothes thoroughly washed and professionally ironed at a discounted rate.</p>
+            </div>
+        </div>
+        <div class="service-note">
+            <p><strong>Note:</strong> This is a drop-off service. You'll need to bring your clothes to our shop and collect them when ready. We do not offer pickup or delivery services.</p>
+        </div>
+    </section>
+
+    <section class="how-it-works" id="how-it-works">
+        <h2>How It Works</h2>
+        <div class="steps-container">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Drop Off Your Clothes</h3>
+                <p>Bring your dirty laundry to our shop during operating hours. We'll count your items and provide a receipt.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Select Your Service</h3>
+                <p>Choose whether you need washing only, ironing only, or both services combined.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Processing</h3>
+                <p>We'll handle your clothes with care, washing and/or ironing them according to their fabric requirements.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>Collect Your Clothes</h3>
+                <p>Return with your receipt to pick up your clean, ready-to-wear clothes at the specified time.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+        <h2>Simple, Affordable Pricing</h2>
+        <div class="pricing-table-simple">
+            <div class="price-row header">
+                <div class="price-cell">Service</div>
+                <div class="price-cell">Price (per item)</div>
+            </div>
+            <div class="price-row">
+                <div class="price-cell">Washing Only</div>
+                <div class="price-cell">₹7</div>
+            </div>
+            <div class="price-row">
+                <div class="price-cell">Ironing Only</div>
+                <div class="price-cell">₹9</div>
+            </div>
+            <div class="price-row highlight">
+                <div class="price-cell">Wash & Iron Combo</div>
+                <div class="price-cell">₹11</div>
+            </div>
+        </div>
+        <div class="pricing-notes">
+            <p><strong>No hidden charges!</strong> Our prices are per piece of clothing, regardless of size or type.</p>
+            <p>For bulk orders (more than 20 items at once), please speak with the staff for potential discounts.</p>
+        </div>
+    </section>
+
+    <section class="turnaround">
+        <h2>Turnaround Time</h2>
+        <div class="turnaround-info">
+            <div class="turnaround-item">
+                <h3>Standard Service</h3>
+                <p>24-48 hours depending on workload</p>
+            </div>
+            <div class="turnaround-item">
+                <h3>Same-Day Service</h3>
+                <p>Drop off before 10 AM, collect after 6 PM (limited availability, additional charges may apply)</p>
+            </div>
+            <div class="turnaround-item">
+                <h3>Peak Season</h3>
+                <p>During exam weeks and semester start/end, please allow for 48-72 hours turnaround time</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Do you count items by piece or by weight?</h3>
+                    <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                </div>
+                <div class="faq-answer">
+                    <p>We count by piece. Each article of clothing is counted as one item, regardless of size. For example, a t-shirt, a pair of pants, and a handkerchief would each count as one item.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>How long have you been in business?</h3>
+                    <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                </div>
+                <div class="faq-answer">
+                    <p>College Laundry has been serving students for over 10 years. We were established in 2015 and have been at the same location since then.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Do I need to separate colored clothes from whites?</h3>
+                    <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                </div>
+                <div class="faq-answer">
+                    <p>No, we handle the sorting process. However, if you have very delicate items or clothes that need special care, please inform us at drop-off.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What if I lose my receipt?</h3>
+                    <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                </div>
+                <div class="faq-answer">
+                    <p>We recommend keeping your receipt safe until collection. If lost, we'll need to verify your identity and may require additional time to locate your items. You might be asked to describe the clothes in detail.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What detergents do you use?</h3>
+                    <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                </div>
+                <div class="faq-answer">
+                    <p>We use standard commercial detergents that are effective for cleaning but gentle on fabrics. If you have specific allergies or requirements, please let us know at drop-off, and we'll do our best to accommodate.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Do you offer any special services for formal wear?</h3>
+                    <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, we can handle formal wear like suits and dresses. These items will be counted separately and may have different pricing based on complexity. Please discuss with our staff when dropping off such items.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+        <h2>What Students Say</h2>
+        <div class="review-cards">
+            <div class="review-card">
+                <p>"I've been using College Laundry for the past 3 years of my degree. The service is consistent and the prices are unbeatable. My clothes always come out clean and well-pressed."</p>
+                <h4>- Sathwik, 3rd Year CSE</h4>
+            </div>
+            <div class="review-card">
+                <p>"As a busy engineering student, I don't have time to do my own laundry properly. College Laundry has been a lifesaver. Affordable and reliable service every time."</p>
+                <h4>- Arjun, 2nd Year ECE</h4>
+            </div>
+            <div class="review-card">
+                <p>"The quality of ironing is exceptional. My formal shirts have never looked better, and at just ₹9 per piece, it's much cheaper than any other option near campus."</p>
+                <h4>- Abhilash, Final Year MBA</h4>
+            </div>
+        </div>
+    </section>
+
+    <section class="location" id="location">
+        <h2>Find Us</h2>
+        <div class="location-container">
+            <div class="location-details">
+                <div class="location-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Address</h3>
+                        <p>Shop, Opposite Hostel No.3<br>Behind Basketball Ground</p>
+                    </div>
+                </div>
+                <div class="location-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h3>Contact</h3>
+                        <p>Phone: +91 9090909090</p>
+                    </div>
+                </div>
+                <div class="location-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h3>Working Hours</h3>
+                        <p><strong>Monday to Saturday:</strong> 8:00 AM - 8:00 PM<br>
+                        <strong>Sunday:</strong> 9:00 AM - 1:00 PM<br>
+                        <strong>College Holidays:</strong> 9:00 AM - 1:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="location-map">
+                <div class="map-placeholder">
+                    <i class="fas fa-map"></i>
+                    <p>Map location - Ask anyone on campus, we're well-known!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="tips">
+        <h2>Laundry Tips for Students</h2>
+        <div class="tips-container">
+            <div class="tip-card">
+                <h3>Sort Your Laundry</h3>
+                <p>While we sort your clothes during washing, bringing your items pre-sorted can speed up the drop-off process.</p>
+            </div>
+            <div class="tip-card">
+                <h3>Check Pockets</h3>
+                <p>Always empty your pockets before bringing clothes in. We're not responsible for items left in pockets!</p>
+            </div>
+            <div class="tip-card">
+                <h3>Mark Special Items</h3>
+                <p>If you have clothes that need special care, attach a note or inform our staff during drop-off.</p>
+            </div>
+            <div class="tip-card">
+                <h3>Keep Your Receipt</h3>
+                <p>Always hold onto your receipt until you've collected your clothes to avoid any confusion.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>College Laundry</h3>
+                <p>Serving the campus community since 2015</p>
+                <p class="footer-contact">
+                    <strong>Phone:</strong> +91 9090909090<br>
+                    <strong>Location:</strong> Laundry shop, opposite Hostel No.3, behind Basketball Ground
+                </p>
+            </div>
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <ul>
+                    <li>Washing (₹7 per item)</li>
+                    <li>Ironing (₹9 per item)</li>
+                    <li>Wash & Iron (₹11 per item)</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Working Hours</h3>
+                <p><strong>Mon-Sat:</strong> 8:00 AM - 8:00 PM</p>
+                <p><strong>Sunday:</strong> 9:00 AM - 1:00 PM</p>
+                <p><strong>College Holidays:</strong> 9:00 AM - 1:00 PM</p>
+            </div>
+            <div class="footer-section">
+                <h3>User Account</h3>
+                <ul>
+                    <li><a href="/login.html" class="footer-link">Login</a></li>
+                    <li><a href="/register.html" class="footer-link">Register</a></li>
+                    <li><a href="#" class="footer-link">Track Order</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 College Laundry. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a href="#home" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+</body>
+</html>
